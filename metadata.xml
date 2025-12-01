@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>AttractAnything</name>
+    <directory>attractanything</directory>
+    <id>3590897769</id>
+    <description>
+    Hold the '/' key to enable pickup attraction; by default, no pickups are attracted.
+	Right-click a pickup to make it be attracted to the player.
+	Middle-click a pickup to cancel its attraction.
+	Pause the game and hold the map key to show on-screen which pickup types can currently be attracted (pickups that will disappear over time have a stopwatch icon at the bottom-right of their icon); left-clicking those pickups will cancel their attraction.
+	All pickup attractions are cleared when starting a new game or continuing a saved game.
+    当按住‘/’键时，启用吸引掉落物功能；初始默认不吸引任何掉落物；
+	使用鼠标右键点击掉落物，这类掉落标记为会被角色吸引；
+	使用鼠标中键点击掉落物可以取消这类掉落物的吸引效果；
+	暂停游戏并按住地图键，屏幕上会显示当前可以吸引的掉落物种类（若是会随着时间消失的掉落物，其图标的右下角会出现怀表标志），左键单击这些掉落物可以取消对它们的吸引效果。
+	每次开始新游戏、继续游戏时，所有掉落物的吸引效果都会被取消。
+	</description>
+    <version>1.02</version>
+    <visibility>Public</visibility>
+    <tag id="Lua"/>
+    <tag id="Pills"/>
+    <tag id="Cards"/>
+    <tag id="Pickups"/>
+    <tag id="Tweaks"/>
+</metadata>
