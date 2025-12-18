@@ -1,5 +1,5 @@
 local AttractAnything = RegisterMod("AttractAnything", 1)
-AttractAnything.VERSION = '1.0.2'
+AttractAnything.VERSION = '1.0.3'
 Isaac.ConsoleOutput("AttractAnything v" .. AttractAnything.VERSION .. " - Keye3Tuido\n")
 AttractAnything.AttractList = {}
 
@@ -94,6 +94,9 @@ local mouseRightPressed = false
 local mouseRightPressing = false
 AttractAnything:AddCallback(ModCallbacks.MC_POST_RENDER, function(self)
     mousePosition = Isaac.WorldToRenderPosition(Input.GetMousePosition(true))+Game():GetRoom():GetRenderScrollOffset()
+    if Game():GetRoom():IsMirrorWorld() then
+        mousePosition.X = Isaac.GetScreenWidth() - mousePosition.X
+    end
     mouseLeftPressed = mouseLeftPressing
     mouseLeftPressing = Input.IsMouseBtnPressed(Mouse.MOUSE_BUTTON_LEFT)
     mouseMiddlePressed = mouseMiddlePressing
